@@ -21,147 +21,219 @@ FUNCTION grafcet_copy : BOOL
     "edges": [
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_5668c6d5-fc62-4e79-b154-42ae18ec6cb2",
+        "source": "INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39",
+        "target": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "targetHandle": "IN2",
-        "id": "xy-edge_INPUT-VARIABLE_5668c6d5-fc62-4e79-b154-42ae18ec6cb2_BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39__output-variable_IN2",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897__output-variable_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_2b4be511-b16f-47b2-b58f-bf1efb06b44f",
+        "source": "INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39",
+        "target": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "targetHandle": "IN1",
-        "id": "xy-edge_INPUT-VARIABLE_2b4be511-b16f-47b2-b58f-bf1efb06b44f_BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39__output-variable_IN1",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897__output-variable_IN1",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_2b4be511-b16f-47b2-b58f-bf1efb06b44f",
+        "source": "INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75",
+        "target": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "targetHandle": "IN1",
-        "id": "xy-edge_INPUT-VARIABLE_2b4be511-b16f-47b2-b58f-bf1efb06b44f_BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75__output-variable_IN1",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef__output-variable_IN1",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_5668c6d5-fc62-4e79-b154-42ae18ec6cb2",
+        "source": "INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75",
+        "target": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "targetHandle": "IN2",
-        "id": "xy-edge_INPUT-VARIABLE_5668c6d5-fc62-4e79-b154-42ae18ec6cb2_BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75__output-variable_IN2",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef__output-variable_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75",
+        "source": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "sourceHandle": "OUT",
-        "target": "BLOCK_3f79b7ae-5645-47d5-a284-85d71add5234",
+        "target": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
         "targetHandle": "IN",
-        "id": "xy-edge_BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75_BLOCK_3f79b7ae-5645-47d5-a284-85d71add5234__OUT_IN",
-        "selected": false
+        "id": "xy-edge_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017__OUT_IN",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_3f79b7ae-5645-47d5-a284-85d71add5234",
+        "source": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
         "sourceHandle": "OUT",
-        "target": "BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c",
+        "target": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "targetHandle": "IN2",
-        "id": "xy-edge_BLOCK_3f79b7ae-5645-47d5-a284-85d71add5234_BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c__OUT_IN2",
-        "selected": false
+        "id": "xy-edge_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c__OUT_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39",
+        "source": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "sourceHandle": "OUT",
-        "target": "BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c",
+        "target": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "targetHandle": "IN1",
-        "id": "xy-edge_BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39_BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c__OUT_IN1",
-        "selected": false
+        "id": "xy-edge_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c__OUT_IN1",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c",
+        "source": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "sourceHandle": "OUT",
-        "target": "BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c",
+        "target": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "targetHandle": "IN1",
-        "id": "xy-edge_BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c_BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c__OUT_IN1",
-        "selected": false
+        "id": "xy-edge_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e__OUT_IN1",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_e53d6d8b-1207-4fb2-b2c3-7bbc291bacaf",
+        "source": "INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c",
+        "target": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "targetHandle": "IN2",
-        "id": "xy-edge_INPUT-VARIABLE_e53d6d8b-1207-4fb2-b2c3-7bbc291bacaf_BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c__output-variable_IN2",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e__output-variable_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_ff264825-e005-4211-b304-8b5a731e5a78",
+        "source": "INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_36062f50-7def-427a-b157-28a3ed532436",
+        "target": "BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4",
         "targetHandle": "IN",
-        "id": "xy-edge_INPUT-VARIABLE_ff264825-e005-4211-b304-8b5a731e5a78_BLOCK_36062f50-7def-427a-b157-28a3ed532436__output-variable_IN",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5_BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4__output-variable_IN",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c",
+        "source": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "sourceHandle": "OUT",
-        "target": "BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1",
+        "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "targetHandle": "IN1",
-        "id": "xy-edge_BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c_BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1__OUT_IN1",
-        "selected": false
+        "id": "xy-edge_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN1",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_36062f50-7def-427a-b157-28a3ed532436",
+        "source": "BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4",
         "sourceHandle": "OUT",
-        "target": "BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1",
+        "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "targetHandle": "IN2",
-        "id": "xy-edge_BLOCK_36062f50-7def-427a-b157-28a3ed532436_BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1__OUT_IN2",
-        "selected": false
+        "id": "xy-edge_BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1",
+        "source": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "sourceHandle": "OUT",
-        "target": "OUTPUT-VARIABLE_7a907c2e-5681-4e63-90c9-24a84dfb743d",
+        "target": "OUTPUT-VARIABLE_6b51a086-4df2-47aa-8d47-fd8be1cf88fd",
         "targetHandle": "input-variable",
-        "id": "xy-edge_BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1_OUTPUT-VARIABLE_7a907c2e-5681-4e63-90c9-24a84dfb743d__OUT_input-variable",
-        "selected": false
+        "id": "xy-edge_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f_OUTPUT-VARIABLE_6b51a086-4df2-47aa-8d47-fd8be1cf88fd__OUT_input-variable",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "BLOCK_5272900b-3af6-4b12-a2a9-b2bf16b204a9",
+        "source": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
         "sourceHandle": "OUT",
-        "target": "BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1",
-        "targetHandle": "IN3",
-        "id": "xy-edge_BLOCK_5272900b-3af6-4b12-a2a9-b2bf16b204a9_BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1__OUT_IN3",
-        "selected": false
+        "target": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
+        "targetHandle": "IN2",
+        "id": "xy-edge_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7__OUT_IN2",
+        "selected": true
       },
       {
         "type": "smoothstep",
-        "source": "INPUT-VARIABLE_9a045578-5c19-416d-9aa3-413b9fda30be",
+        "source": "INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5",
         "sourceHandle": "output-variable",
-        "target": "BLOCK_5272900b-3af6-4b12-a2a9-b2bf16b204a9",
+        "target": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
+        "targetHandle": "IN1",
+        "id": "xy-edge_INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7__output-variable_IN1",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
+        "sourceHandle": "OUT",
+        "target": "OUTPUT-VARIABLE_86c4ccfa-4ac7-4f24-91b2-497f88d69064",
+        "targetHandle": "input-variable",
+        "id": "xy-edge_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641_OUTPUT-VARIABLE_86c4ccfa-4ac7-4f24-91b2-497f88d69064__OUT_input-variable",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e",
         "targetHandle": "IN",
-        "id": "xy-edge_INPUT-VARIABLE_9a045578-5c19-416d-9aa3-413b9fda30be_BLOCK_5272900b-3af6-4b12-a2a9-b2bf16b204a9__output-variable_IN",
-        "selected": false
+        "id": "xy-edge_INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f_BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e__output-variable_IN",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
+        "targetHandle": "IN1",
+        "id": "xy-edge_BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN1",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
+        "targetHandle": "IN2",
+        "id": "xy-edge_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN2",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
+        "targetHandle": "IN3",
+        "id": "xy-edge_BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN3",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_5a501e2d-53f6-4a18-bb76-dfc599d3a858",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f",
+        "targetHandle": "IN",
+        "id": "xy-edge_INPUT-VARIABLE_5a501e2d-53f6-4a18-bb76-dfc599d3a858_BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f__output-variable_IN",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_b3aa7540-b329-415e-bfbe-df4836997e85",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1",
+        "targetHandle": "IN",
+        "id": "xy-edge_INPUT-VARIABLE_b3aa7540-b329-415e-bfbe-df4836997e85_BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1__output-variable_IN",
+        "selected": true
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
+        "targetHandle": "IN3",
+        "id": "xy-edge_BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN3",
+        "selected": true
       }
     ],
     "nodes": [
       {
-        "id": "INPUT-VARIABLE_2b4be511-b16f-47b2-b58f-bf1efb06b44f",
+        "id": "INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2",
         "type": "input-variable",
         "position": {
-          "x": 768,
-          "y": 320
+          "x": 560,
+          "y": 400
         },
         "width": 128,
         "height": 32,
@@ -173,8 +245,8 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 880,
-                "y": 336
+                "x": 672,
+                "y": 416
               },
               "relPosition": {
                 "x": 112,
@@ -189,8 +261,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 880,
-                "y": 336
+                "x": 672,
+                "y": 416
               },
               "relPosition": {
                 "x": 112,
@@ -203,8 +275,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "outputConnector": {
             "glbPosition": {
-              "x": 880,
-              "y": 336
+              "x": 672,
+              "y": 416
             },
             "relPosition": {
               "x": 112,
@@ -214,7 +286,7 @@ FUNCTION grafcet_copy : BOOL
             "position": "right",
             "type": "source"
           },
-          "numericId": "8881515",
+          "numericId": "1901386",
           "variable": {
             "id": "",
             "name": "WaterLevel",
@@ -241,18 +313,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_1ea7ac12-9efd-468d-a76f-8e74a6bb3d39",
+        "id": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "type": "block",
         "position": {
-          "x": 1200,
-          "y": 192
+          "x": 992,
+          "y": 272
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 240
+                "x": 992,
+                "y": 320
               },
               "relPosition": {
                 "x": 0,
@@ -268,8 +340,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 288
+                "x": 992,
+                "y": 368
               },
               "relPosition": {
                 "x": 0,
@@ -285,8 +357,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1284,
-                "y": 240
+                "x": 1076,
+                "y": 320
               },
               "relPosition": {
                 "x": 84,
@@ -304,8 +376,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 240
+                "x": 992,
+                "y": 320
               },
               "relPosition": {
                 "x": 0,
@@ -321,8 +393,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 288
+                "x": 992,
+                "y": 368
               },
               "relPosition": {
                 "x": 0,
@@ -340,8 +412,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1284,
-                "y": 240
+                "x": 1076,
+                "y": 320
               },
               "relPosition": {
                 "x": 84,
@@ -358,8 +430,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1200,
-              "y": 240
+              "x": 992,
+              "y": 320
             },
             "relPosition": {
               "x": 0,
@@ -375,8 +447,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1284,
-              "y": 240
+              "x": 1076,
+              "y": 320
             },
             "relPosition": {
               "x": 84,
@@ -390,7 +462,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "3547257",
+          "numericId": "2742332",
           "variant": {
             "name": "LE",
             "type": "function",
@@ -447,11 +519,11 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "INPUT-VARIABLE_5668c6d5-fc62-4e79-b154-42ae18ec6cb2",
+        "id": "INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213",
         "type": "input-variable",
         "position": {
-          "x": 1088,
-          "y": 352
+          "x": 880,
+          "y": 432
         },
         "width": 128,
         "height": 32,
@@ -463,8 +535,8 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 368
+                "x": 992,
+                "y": 448
               },
               "relPosition": {
                 "x": 112,
@@ -479,8 +551,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1200,
-                "y": 368
+                "x": 992,
+                "y": 448
               },
               "relPosition": {
                 "x": 112,
@@ -493,8 +565,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "outputConnector": {
             "glbPosition": {
-              "x": 1200,
-              "y": 368
+              "x": 992,
+              "y": 448
             },
             "relPosition": {
               "x": 112,
@@ -504,7 +576,7 @@ FUNCTION grafcet_copy : BOOL
             "position": "right",
             "type": "source"
           },
-          "numericId": "6548159",
+          "numericId": "8820357",
           "variable": {
             "id": "",
             "name": "HighLevel",
@@ -531,11 +603,11 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "OUTPUT-VARIABLE_7a907c2e-5681-4e63-90c9-24a84dfb743d",
+        "id": "OUTPUT-VARIABLE_6b51a086-4df2-47aa-8d47-fd8be1cf88fd",
         "type": "output-variable",
         "position": {
-          "x": 2224,
-          "y": 256
+          "x": 2016,
+          "y": 336
         },
         "width": 128,
         "height": 32,
@@ -547,8 +619,8 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 2224,
-                "y": 272
+                "x": 2016,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -562,8 +634,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 2224,
-                "y": 272
+                "x": 2016,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -577,8 +649,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [],
           "inputConnector": {
             "glbPosition": {
-              "x": 2224,
-              "y": 272
+              "x": 2016,
+              "y": 352
             },
             "relPosition": {
               "x": 0,
@@ -588,7 +660,7 @@ FUNCTION grafcet_copy : BOOL
             "position": "left",
             "type": "target"
           },
-          "numericId": "9203863",
+          "numericId": "7003794",
           "variable": {
             "id": "",
             "name": "ValveOpen",
@@ -615,18 +687,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_1cd7153b-e3a3-4416-afb7-a1be0f309a75",
+        "id": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "type": "block",
         "position": {
-          "x": 1248,
-          "y": 432
+          "x": 1040,
+          "y": 512
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1248,
-                "y": 480
+                "x": 1040,
+                "y": 560
               },
               "relPosition": {
                 "x": 0,
@@ -642,8 +714,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1248,
-                "y": 528
+                "x": 1040,
+                "y": 608
               },
               "relPosition": {
                 "x": 0,
@@ -659,8 +731,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1332,
-                "y": 480
+                "x": 1124,
+                "y": 560
               },
               "relPosition": {
                 "x": 84,
@@ -678,8 +750,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1248,
-                "y": 480
+                "x": 1040,
+                "y": 560
               },
               "relPosition": {
                 "x": 0,
@@ -695,8 +767,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1248,
-                "y": 528
+                "x": 1040,
+                "y": 608
               },
               "relPosition": {
                 "x": 0,
@@ -714,8 +786,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1332,
-                "y": 480
+                "x": 1124,
+                "y": 560
               },
               "relPosition": {
                 "x": 84,
@@ -732,8 +804,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1248,
-              "y": 480
+              "x": 1040,
+              "y": 560
             },
             "relPosition": {
               "x": 0,
@@ -749,8 +821,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1332,
-              "y": 480
+              "x": 1124,
+              "y": 560
             },
             "relPosition": {
               "x": 84,
@@ -764,7 +836,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "4486415",
+          "numericId": "2721156",
           "variant": {
             "name": "GT",
             "type": "function",
@@ -821,11 +893,11 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "INPUT-VARIABLE_e53d6d8b-1207-4fb2-b2c3-7bbc291bacaf",
-        "type": "input-variable",
+        "id": "OUTPUT-VARIABLE_86c4ccfa-4ac7-4f24-91b2-497f88d69064",
+        "type": "output-variable",
         "position": {
-          "x": 1600,
-          "y": 368
+          "x": 2016,
+          "y": 576
         },
         "width": 128,
         "height": 32,
@@ -837,8 +909,92 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 1712,
-                "y": 384
+                "x": 2016,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 16
+              },
+              "id": "input-variable",
+              "position": "left",
+              "type": "target"
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 2016,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 16
+              },
+              "id": "input-variable",
+              "position": "left",
+              "type": "target"
+            }
+          ],
+          "outputHandles": [],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 2016,
+              "y": 592
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 16
+            },
+            "id": "input-variable",
+            "position": "left",
+            "type": "target"
+          },
+          "numericId": "8239578",
+          "variable": {
+            "id": "",
+            "name": "PurgeOpen",
+            "type": {
+              "definition": "base-type",
+              "value": "BOOL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "output-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f",
+        "type": "input-variable",
+        "position": {
+          "x": 1392,
+          "y": 448
+        },
+        "width": 128,
+        "height": 32,
+        "measured": {
+          "width": 128,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1504,
+                "y": 464
               },
               "relPosition": {
                 "x": 112,
@@ -853,8 +1009,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1712,
-                "y": 384
+                "x": 1504,
+                "y": 464
               },
               "relPosition": {
                 "x": 112,
@@ -867,8 +1023,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "outputConnector": {
             "glbPosition": {
-              "x": 1712,
-              "y": 384
+              "x": 1504,
+              "y": 464
             },
             "relPosition": {
               "x": 112,
@@ -878,7 +1034,7 @@ FUNCTION grafcet_copy : BOOL
             "position": "right",
             "type": "source"
           },
-          "numericId": "1549847",
+          "numericId": "3414621",
           "variable": {
             "id": "",
             "name": "LowLevel",
@@ -905,11 +1061,11 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "INPUT-VARIABLE_ff264825-e005-4211-b304-8b5a731e5a78",
+        "id": "INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5",
         "type": "input-variable",
         "position": {
-          "x": 1648,
-          "y": 464
+          "x": 1440,
+          "y": 544
         },
         "width": 128,
         "height": 32,
@@ -921,8 +1077,8 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 1760,
-                "y": 480
+                "x": 1552,
+                "y": 560
               },
               "relPosition": {
                 "x": 112,
@@ -937,8 +1093,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1760,
-                "y": 480
+                "x": 1552,
+                "y": 560
               },
               "relPosition": {
                 "x": 112,
@@ -951,8 +1107,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "outputConnector": {
             "glbPosition": {
-              "x": 1760,
-              "y": 480
+              "x": 1552,
+              "y": 560
             },
             "relPosition": {
               "x": 112,
@@ -962,7 +1118,7 @@ FUNCTION grafcet_copy : BOOL
             "position": "right",
             "type": "source"
           },
-          "numericId": "3040792",
+          "numericId": "3732315",
           "variable": {
             "id": "",
             "name": "VeryHighLevel",
@@ -989,18 +1145,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_3d45e711-c443-44d5-8dee-c48d50cc4d3c",
+        "id": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "type": "block",
         "position": {
-          "x": 1504,
-          "y": 224
+          "x": 1296,
+          "y": 304
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1504,
-                "y": 272
+                "x": 1296,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -1016,8 +1172,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1504,
-                "y": 320
+                "x": 1296,
+                "y": 400
               },
               "relPosition": {
                 "x": 0,
@@ -1033,8 +1189,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1588,
-                "y": 272
+                "x": 1380,
+                "y": 352
               },
               "relPosition": {
                 "x": 84,
@@ -1052,8 +1208,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1504,
-                "y": 272
+                "x": 1296,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -1069,8 +1225,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1504,
-                "y": 320
+                "x": 1296,
+                "y": 400
               },
               "relPosition": {
                 "x": 0,
@@ -1088,8 +1244,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1588,
-                "y": 272
+                "x": 1380,
+                "y": 352
               },
               "relPosition": {
                 "x": 84,
@@ -1106,8 +1262,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1504,
-              "y": 272
+              "x": 1296,
+              "y": 352
             },
             "relPosition": {
               "x": 0,
@@ -1123,8 +1279,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1588,
-              "y": 272
+              "x": 1380,
+              "y": 352
             },
             "relPosition": {
               "x": 84,
@@ -1138,7 +1294,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "7351917",
+          "numericId": "5850205",
           "variant": {
             "name": "AND",
             "type": "function",
@@ -1195,18 +1351,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_3f79b7ae-5645-47d5-a284-85d71add5234",
+        "id": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
         "type": "block",
         "position": {
-          "x": 1392,
-          "y": 416
+          "x": 1184,
+          "y": 496
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1392,
-                "y": 464
+                "x": 1184,
+                "y": 544
               },
               "relPosition": {
                 "x": 0,
@@ -1222,8 +1378,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1464,
-                "y": 464
+                "x": 1256,
+                "y": 544
               },
               "relPosition": {
                 "x": 72,
@@ -1241,8 +1397,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1392,
-                "y": 464
+                "x": 1184,
+                "y": 544
               },
               "relPosition": {
                 "x": 0,
@@ -1260,8 +1416,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1464,
-                "y": 464
+                "x": 1256,
+                "y": 544
               },
               "relPosition": {
                 "x": 72,
@@ -1278,8 +1434,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1392,
-              "y": 464
+              "x": 1184,
+              "y": 544
             },
             "relPosition": {
               "x": 0,
@@ -1295,8 +1451,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1464,
-              "y": 464
+              "x": 1256,
+              "y": 544
             },
             "relPosition": {
               "x": 72,
@@ -1310,7 +1466,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "4049021",
+          "numericId": "8118410",
           "variant": {
             "name": "NOT",
             "type": "function",
@@ -1359,18 +1515,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_b1ee5bab-a689-4639-865d-8e6e47ba058c",
+        "id": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "type": "block",
         "position": {
-          "x": 1696,
-          "y": 224
+          "x": 1488,
+          "y": 304
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 272
+                "x": 1488,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -1386,8 +1542,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 320
+                "x": 1488,
+                "y": 400
               },
               "relPosition": {
                 "x": 0,
@@ -1403,8 +1559,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1780,
-                "y": 272
+                "x": 1572,
+                "y": 352
               },
               "relPosition": {
                 "x": 84,
@@ -1422,8 +1578,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 272
+                "x": 1488,
+                "y": 352
               },
               "relPosition": {
                 "x": 0,
@@ -1439,8 +1595,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 320
+                "x": 1488,
+                "y": 400
               },
               "relPosition": {
                 "x": 0,
@@ -1458,8 +1614,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1780,
-                "y": 272
+                "x": 1572,
+                "y": 352
               },
               "relPosition": {
                 "x": 84,
@@ -1476,8 +1632,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1696,
-              "y": 272
+              "x": 1488,
+              "y": 352
             },
             "relPosition": {
               "x": 0,
@@ -1493,8 +1649,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1780,
-              "y": 272
+              "x": 1572,
+              "y": 352
             },
             "relPosition": {
               "x": 84,
@@ -1508,7 +1664,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "4860223",
+          "numericId": "1117568",
           "variant": {
             "name": "XOR",
             "type": "function",
@@ -1565,18 +1721,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_36062f50-7def-427a-b157-28a3ed532436",
+        "id": "BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4",
         "type": "block",
         "position": {
-          "x": 1824,
-          "y": 304
+          "x": 1616,
+          "y": 384
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1824,
-                "y": 352
+                "x": 1616,
+                "y": 432
               },
               "relPosition": {
                 "x": 0,
@@ -1592,8 +1748,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1896,
-                "y": 352
+                "x": 1688,
+                "y": 432
               },
               "relPosition": {
                 "x": 72,
@@ -1611,8 +1767,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1824,
-                "y": 352
+                "x": 1616,
+                "y": 432
               },
               "relPosition": {
                 "x": 0,
@@ -1630,8 +1786,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1896,
-                "y": 352
+                "x": 1688,
+                "y": 432
               },
               "relPosition": {
                 "x": 72,
@@ -1648,8 +1804,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1824,
-              "y": 352
+              "x": 1616,
+              "y": 432
             },
             "relPosition": {
               "x": 0,
@@ -1665,8 +1821,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1896,
-              "y": 352
+              "x": 1688,
+              "y": 432
             },
             "relPosition": {
               "x": 72,
@@ -1680,7 +1836,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "347915",
+          "numericId": "5502262",
           "variant": {
             "name": "NOT",
             "type": "function",
@@ -1729,18 +1885,18 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_07011c22-d3d6-4db7-8447-aa1bc4f713e1",
+        "id": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "type": "block",
         "position": {
-          "x": 2000,
-          "y": 48
+          "x": 1792,
+          "y": 128
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 96
+                "x": 1792,
+                "y": 176
               },
               "relPosition": {
                 "x": 0,
@@ -1756,8 +1912,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 144
+                "x": 1792,
+                "y": 224
               },
               "relPosition": {
                 "x": 0,
@@ -1773,8 +1929,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 192
+                "x": 1792,
+                "y": 272
               },
               "relPosition": {
                 "x": 0,
@@ -1790,8 +1946,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 2084,
-                "y": 96
+                "x": 1876,
+                "y": 176
               },
               "relPosition": {
                 "x": 84,
@@ -1809,8 +1965,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 96
+                "x": 1792,
+                "y": 176
               },
               "relPosition": {
                 "x": 0,
@@ -1826,8 +1982,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 144
+                "x": 1792,
+                "y": 224
               },
               "relPosition": {
                 "x": 0,
@@ -1843,8 +1999,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 2000,
-                "y": 192
+                "x": 1792,
+                "y": 272
               },
               "relPosition": {
                 "x": 0,
@@ -1862,8 +2018,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 2084,
-                "y": 96
+                "x": 1876,
+                "y": 176
               },
               "relPosition": {
                 "x": 84,
@@ -1880,8 +2036,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 2000,
-              "y": 96
+              "x": 1792,
+              "y": 176
             },
             "relPosition": {
               "x": 0,
@@ -1897,8 +2053,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 2084,
-              "y": 96
+              "x": 1876,
+              "y": 176
             },
             "relPosition": {
               "x": 84,
@@ -1912,7 +2068,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "8936803",
+          "numericId": "9531382",
           "variant": {
             "name": "AND",
             "type": "function",
@@ -1977,18 +2133,472 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "BLOCK_5272900b-3af6-4b12-a2a9-b2bf16b204a9",
+        "id": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
         "type": "block",
         "position": {
-          "x": 1760,
-          "y": 96
+          "x": 1584,
+          "y": 608
         },
         "data": {
           "handles": [
             {
               "glbPosition": {
-                "x": 1760,
+                "x": 1584,
+                "y": 656
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1584,
+                "y": 704
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1668,
+                "y": 656
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 1584,
+                "y": 656
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1584,
+                "y": 704
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1668,
+                "y": 656
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 1584,
+              "y": 656
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1668,
+              "y": 656
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "782219",
+          "variant": {
+            "name": "XOR",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 120,
+        "measured": {
+          "width": 84,
+          "height": 120
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
+        "type": "block",
+        "position": {
+          "x": 1728,
+          "y": 544
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 640
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 688
+              },
+              "relPosition": {
+                "x": 0,
                 "y": 144
+              },
+              "id": "IN3",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 144,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1812,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 640
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1728,
+                "y": 688
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 144
+              },
+              "id": "IN3",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 144,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1812,
+                "y": 592
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 1728,
+              "y": 592
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1812,
+              "y": 592
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "4855584",
+          "variant": {
+            "name": "AND",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN3",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 168,
+        "measured": {
+          "width": 84,
+          "height": 168
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e",
+        "type": "block",
+        "position": {
+          "x": 1616,
+          "y": 480
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1616,
+                "y": 528
               },
               "relPosition": {
                 "x": 0,
@@ -2004,8 +2614,8 @@ FUNCTION grafcet_copy : BOOL
             },
             {
               "glbPosition": {
-                "x": 1832,
-                "y": 144
+                "x": 1688,
+                "y": 528
               },
               "relPosition": {
                 "x": 72,
@@ -2023,8 +2633,8 @@ FUNCTION grafcet_copy : BOOL
           "inputHandles": [
             {
               "glbPosition": {
-                "x": 1760,
-                "y": 144
+                "x": 1616,
+                "y": 528
               },
               "relPosition": {
                 "x": 0,
@@ -2042,8 +2652,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1832,
-                "y": 144
+                "x": 1688,
+                "y": 528
               },
               "relPosition": {
                 "x": 72,
@@ -2060,8 +2670,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "inputConnector": {
             "glbPosition": {
-              "x": 1760,
-              "y": 144
+              "x": 1616,
+              "y": 528
             },
             "relPosition": {
               "x": 0,
@@ -2077,8 +2687,8 @@ FUNCTION grafcet_copy : BOOL
           },
           "outputConnector": {
             "glbPosition": {
-              "x": 1832,
-              "y": 144
+              "x": 1688,
+              "y": 528
             },
             "relPosition": {
               "x": 72,
@@ -2092,7 +2702,7 @@ FUNCTION grafcet_copy : BOOL
               "right": 0
             }
           },
-          "numericId": "1719034",
+          "numericId": "8188401",
           "variant": {
             "name": "NOT",
             "type": "function",
@@ -2141,11 +2751,175 @@ FUNCTION grafcet_copy : BOOL
         "dragging": false
       },
       {
-        "id": "INPUT-VARIABLE_9a045578-5c19-416d-9aa3-413b9fda30be",
+        "id": "BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f",
+        "type": "block",
+        "position": {
+          "x": 1552,
+          "y": 176
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1552,
+                "y": 224
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1624,
+                "y": 224
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 1552,
+                "y": 224
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1624,
+                "y": 224
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 1552,
+              "y": 224
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1624,
+              "y": 224
+            },
+            "relPosition": {
+              "x": 72,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "3407410",
+          "variant": {
+            "name": "NOT",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": false,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 72,
+        "height": 72,
+        "measured": {
+          "width": 72,
+          "height": 72
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "INPUT-VARIABLE_5a501e2d-53f6-4a18-bb76-dfc599d3a858",
         "type": "input-variable",
         "position": {
-          "x": 1584,
-          "y": 144
+          "x": 1376,
+          "y": 224
         },
         "width": 128,
         "height": 32,
@@ -2157,8 +2931,8 @@ FUNCTION grafcet_copy : BOOL
           "handles": [
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 160
+                "x": 1488,
+                "y": 240
               },
               "relPosition": {
                 "x": 112,
@@ -2173,8 +2947,8 @@ FUNCTION grafcet_copy : BOOL
           "outputHandles": [
             {
               "glbPosition": {
-                "x": 1696,
-                "y": 160
+                "x": 1488,
+                "y": 240
               },
               "relPosition": {
                 "x": 112,
@@ -2187,8 +2961,8 @@ FUNCTION grafcet_copy : BOOL
           ],
           "outputConnector": {
             "glbPosition": {
-              "x": 1696,
-              "y": 160
+              "x": 1488,
+              "y": 240
             },
             "relPosition": {
               "x": 112,
@@ -2198,10 +2972,258 @@ FUNCTION grafcet_copy : BOOL
             "position": "right",
             "type": "source"
           },
-          "numericId": "731969",
+          "numericId": "10438005",
           "variable": {
             "id": "",
             "name": "PurgeOpened",
+            "type": {
+              "definition": "base-type",
+              "value": "BOOL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "input-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1",
+        "type": "block",
+        "position": {
+          "x": 1584,
+          "y": 784
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1584,
+                "y": 832
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1656,
+                "y": 832
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 1584,
+                "y": 832
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1656,
+                "y": 832
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 1584,
+              "y": 832
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1656,
+              "y": 832
+            },
+            "relPosition": {
+              "x": 72,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "9637419",
+          "variant": {
+            "name": "NOT",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": false,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 72,
+        "height": 72,
+        "measured": {
+          "width": 72,
+          "height": 72
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "INPUT-VARIABLE_b3aa7540-b329-415e-bfbe-df4836997e85",
+        "type": "input-variable",
+        "position": {
+          "x": 1376,
+          "y": 800
+        },
+        "width": 128,
+        "height": 32,
+        "measured": {
+          "width": 128,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1488,
+                "y": 816
+              },
+              "relPosition": {
+                "x": 112,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "inputHandles": [],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1488,
+                "y": 816
+              },
+              "relPosition": {
+                "x": 112,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1488,
+              "y": 816
+            },
+            "relPosition": {
+              "x": 112,
+              "y": 16
+            },
+            "id": "output-variable",
+            "position": "right",
+            "type": "source"
+          },
+          "numericId": "9776886",
+          "variable": {
+            "id": "",
+            "name": "ValveOpened",
             "type": {
               "definition": "base-type",
               "value": "BOOL"
