@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1744" height="848" viewBox="500 68 1744 848">
+<title>grafcet</title>
+<desc>Function-block diagram generated from an FBD JSON graph. Coordinates and connections are taken from the source file.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<rect x="500" y="68" width="1744" height="848" fill="#ffffff"/>
+<style>
+ text { font-family: Arial, sans-serif; fill: #172033; }
+ .wire { fill:none; stroke:#475569; stroke-width:2; marker-end:url(#arrow); }
+ .block { fill:#eef2ff; stroke:#5264a8; stroke-width:2; rx:8; }
+ .variable { fill:#ecfdf5; stroke:#16845b; stroke-width:2; rx:6; }
+ .port { font-size:11px; fill:#475569; }
+ .label { font-size:14px; font-weight:600; text-anchor:middle; dominant-baseline:middle; }
+ .kind { font-size:10px; fill:#64748b; text-anchor:middle; }
+</style>
+<path class="wire" d="M 992 448 C 1027 448, 957 368, 992 368"/>
+<text class="port" x="985" y="363" text-anchor="end">IN2</text>
+<path class="wire" d="M 672 416 C 816 416, 848 320, 992 320"/>
+<text class="port" x="985" y="315" text-anchor="end">IN1</text>
+<path class="wire" d="M 672 416 C 837.6 416, 874.4 560, 1040 560"/>
+<text class="port" x="1033" y="555" text-anchor="end">IN1</text>
+<path class="wire" d="M 992 448 C 1027 448, 1005 608, 1040 608"/>
+<text class="port" x="1033" y="603" text-anchor="end">IN2</text>
+<path class="wire" d="M 1124 560 C 1159 560, 1149 512, 1184 512"/>
+<text class="port" x="1177" y="507" text-anchor="end">IN</text>
+<path class="wire" d="M 1256 512 C 1291 512, 1261 400, 1296 400"/>
+<text class="port" x="1289" y="395" text-anchor="end">IN2</text>
+<path class="wire" d="M 1076 320 C 1175 320, 1197 352, 1296 352"/>
+<text class="port" x="1289" y="347" text-anchor="end">IN1</text>
+<path class="wire" d="M 1380 352 C 1428.6 352, 1439.4 352, 1488 352"/>
+<text class="port" x="1481" y="347" text-anchor="end">IN1</text>
+<path class="wire" d="M 1504 464 C 1539 464, 1453 400, 1488 400"/>
+<text class="port" x="1481" y="395" text-anchor="end">IN2</text>
+<path class="wire" d="M 1552 560 C 1587 560, 1581 432, 1616 432"/>
+<text class="port" x="1609" y="427" text-anchor="end">IN</text>
+<path class="wire" d="M 1572 352 C 1671 352, 1693 176, 1792 176"/>
+<text class="port" x="1785" y="171" text-anchor="end">IN1</text>
+<path class="wire" d="M 1688 432 C 1734.8 432, 1745.2 224, 1792 224"/>
+<text class="port" x="1785" y="219" text-anchor="end">IN2</text>
+<path class="wire" d="M 1876 176 C 1939 176, 1953 352, 2016 352"/>
+<text class="port" x="2009" y="347" text-anchor="end">input-variable</text>
+<path class="wire" d="M 1552 560 C 1587 560, 1549 656, 1584 656"/>
+<text class="port" x="1577" y="651" text-anchor="end">IN1</text>
+<path class="wire" d="M 1812 592 C 1903.8 592, 1924.2 592, 2016 592"/>
+<text class="port" x="2009" y="587" text-anchor="end">input-variable</text>
+<path class="wire" d="M 1504 464 C 1554.4 464, 1565.6 528, 1616 528"/>
+<text class="port" x="1609" y="523" text-anchor="end">IN</text>
+<path class="wire" d="M 1688 528 C 1723 528, 1693 592, 1728 592"/>
+<text class="port" x="1721" y="587" text-anchor="end">IN1</text>
+<path class="wire" d="M 1668 656 C 1703 656, 1693 640, 1728 640"/>
+<text class="port" x="1721" y="635" text-anchor="end">IN2</text>
+<path class="wire" d="M 1624 224 C 1699.6 224, 1716.4 272, 1792 272"/>
+<text class="port" x="1785" y="267" text-anchor="end">IN3</text>
+<path class="wire" d="M 1488 240 C 1523 240, 1517 224, 1552 224"/>
+<text class="port" x="1545" y="219" text-anchor="end">IN</text>
+<path class="wire" d="M 1488 816 C 1531.2 816, 1540.8 832, 1584 832"/>
+<text class="port" x="1577" y="827" text-anchor="end">IN</text>
+<path class="wire" d="M 1656 832 C 1691 832, 1693 688, 1728 688"/>
+<text class="port" x="1721" y="683" text-anchor="end">IN3</text>
+<path class="wire" d="M 1124 560 C 1331 560, 1377 704, 1584 704"/>
+<text class="port" x="1577" y="699" text-anchor="end">IN2</text>
+<rect class="variable" x="560" y="400" width="128" height="32"/>
+<text class="label" x="624" y="416">WaterLevel</text>
+<rect class="block" x="992" y="272" width="84" height="120"/>
+<text class="label" x="1034" y="332">LE</text>
+<text class="kind" x="1034" y="384">Comparison</text>
+<rect class="variable" x="880" y="432" width="128" height="32"/>
+<text class="label" x="944" y="448">HighLevel</text>
+<rect class="variable" x="2016" y="336" width="128" height="32"/>
+<text class="label" x="2080" y="352">ValveOpen</text>
+<rect class="block" x="1040" y="512" width="84" height="120"/>
+<text class="label" x="1082" y="572">GT</text>
+<text class="kind" x="1082" y="624">Comparison</text>
+<rect class="variable" x="2016" y="576" width="128" height="32"/>
+<text class="label" x="2080" y="592">PurgeOpen</text>
+<rect class="variable" x="1392" y="448" width="128" height="32"/>
+<text class="label" x="1456" y="464">LowLevel</text>
+<rect class="variable" x="1440" y="544" width="128" height="32"/>
+<text class="label" x="1504" y="560">VeryHighLevel</text>
+<rect class="block" x="1296" y="304" width="84" height="120"/>
+<text class="label" x="1338" y="364">AND</text>
+<text class="kind" x="1338" y="416">Bitwise</text>
+<rect class="block" x="1184" y="464" width="72" height="72"/>
+<text class="label" x="1220" y="500">NOT</text>
+<text class="kind" x="1220" y="528">Bitwise</text>
+<rect class="block" x="1488" y="304" width="84" height="120"/>
+<text class="label" x="1530" y="364">XOR</text>
+<text class="kind" x="1530" y="416">Bitwise</text>
+<rect class="block" x="1616" y="384" width="72" height="72"/>
+<text class="label" x="1652" y="420">NOT</text>
+<text class="kind" x="1652" y="448">Bitwise</text>
+<rect class="block" x="1792" y="128" width="84" height="168"/>
+<text class="label" x="1834" y="212">AND</text>
+<text class="kind" x="1834" y="288">Bitwise</text>
+<rect class="block" x="1584" y="608" width="84" height="120"/>
+<text class="label" x="1626" y="668">XOR</text>
+<text class="kind" x="1626" y="720">Bitwise</text>
+<rect class="block" x="1728" y="544" width="84" height="168"/>
+<text class="label" x="1770" y="628">AND</text>
+<text class="kind" x="1770" y="704">Bitwise</text>
+<rect class="block" x="1616" y="480" width="72" height="72"/>
+<text class="label" x="1652" y="516">NOT</text>
+<text class="kind" x="1652" y="544">Bitwise</text>
+<rect class="block" x="1552" y="176" width="72" height="72"/>
+<text class="label" x="1588" y="212">NOT</text>
+<text class="kind" x="1588" y="240">Bitwise</text>
+<rect class="variable" x="1376" y="224" width="128" height="32"/>
+<text class="label" x="1440" y="240">PurgeOpened</text>
+<rect class="block" x="1584" y="784" width="72" height="72"/>
+<text class="label" x="1620" y="820">NOT</text>
+<text class="kind" x="1620" y="848">Bitwise</text>
+<rect class="variable" x="1376" y="800" width="128" height="32"/>
+<text class="label" x="1440" y="816">ValveOpened</text>
+</svg>
