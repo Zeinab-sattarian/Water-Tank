@@ -26,7 +26,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "targetHandle": "IN2",
         "id": "xy-edge_INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897__output-variable_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -35,7 +35,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897",
         "targetHandle": "IN1",
         "id": "xy-edge_INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897__output-variable_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -44,7 +44,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "targetHandle": "IN1",
         "id": "xy-edge_INPUT-VARIABLE_eae76562-52bf-4be6-9ce4-108ed9571bd2_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef__output-variable_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -53,7 +53,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
         "targetHandle": "IN2",
         "id": "xy-edge_INPUT-VARIABLE_4c786acc-4a7c-478b-886a-9dcbd4dc8213_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef__output-variable_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -62,7 +62,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
         "targetHandle": "IN",
         "id": "xy-edge_BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017__OUT_IN",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -71,7 +71,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "targetHandle": "IN2",
         "id": "xy-edge_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c__OUT_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -80,7 +80,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c",
         "targetHandle": "IN1",
         "id": "xy-edge_BLOCK_0f8ff3cc-dcba-4eac-aef0-b8cc9c7cd897_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c__OUT_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -89,7 +89,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "targetHandle": "IN1",
         "id": "xy-edge_BLOCK_e20291d1-d477-4eab-b567-9bd2f1d1055c_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e__OUT_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -98,7 +98,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e",
         "targetHandle": "IN2",
         "id": "xy-edge_INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e__output-variable_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -107,7 +107,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4",
         "targetHandle": "IN",
         "id": "xy-edge_INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5_BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4__output-variable_IN",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -116,7 +116,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "targetHandle": "IN1",
         "id": "xy-edge_BLOCK_f61c777d-6e97-400d-8420-85b9e9c4ba5e_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -125,7 +125,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "targetHandle": "IN2",
         "id": "xy-edge_BLOCK_a39389c8-b4a2-458b-b0b3-13df4691d2c4_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -134,16 +134,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "OUTPUT-VARIABLE_6b51a086-4df2-47aa-8d47-fd8be1cf88fd",
         "targetHandle": "input-variable",
         "id": "xy-edge_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f_OUTPUT-VARIABLE_6b51a086-4df2-47aa-8d47-fd8be1cf88fd__OUT_input-variable",
-        "selected": true
-      },
-      {
-        "type": "smoothstep",
-        "source": "BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017",
-        "sourceHandle": "OUT",
-        "target": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
-        "targetHandle": "IN2",
-        "id": "xy-edge_BLOCK_6b69a1e2-e91b-4336-a31b-84ebb9a97017_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7__OUT_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -152,7 +143,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
         "targetHandle": "IN1",
         "id": "xy-edge_INPUT-VARIABLE_ee3f135d-606b-4690-aa03-b82a3115b8f5_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7__output-variable_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -161,7 +152,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "OUTPUT-VARIABLE_86c4ccfa-4ac7-4f24-91b2-497f88d69064",
         "targetHandle": "input-variable",
         "id": "xy-edge_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641_OUTPUT-VARIABLE_86c4ccfa-4ac7-4f24-91b2-497f88d69064__OUT_input-variable",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -170,7 +161,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e",
         "targetHandle": "IN",
         "id": "xy-edge_INPUT-VARIABLE_c9461591-f352-43b0-b77c-b8b44f20753f_BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e__output-variable_IN",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -179,7 +170,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
         "targetHandle": "IN1",
         "id": "xy-edge_BLOCK_4caed8e4-6737-4103-a777-f1f055b0e95e_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN1",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -188,7 +179,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
         "targetHandle": "IN2",
         "id": "xy-edge_BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN2",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -197,7 +188,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f",
         "targetHandle": "IN3",
         "id": "xy-edge_BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f_BLOCK_c9184980-80bf-447e-a7c3-eeb47677283f__OUT_IN3",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -206,7 +197,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f",
         "targetHandle": "IN",
         "id": "xy-edge_INPUT-VARIABLE_5a501e2d-53f6-4a18-bb76-dfc599d3a858_BLOCK_7d01537f-563e-4977-89d6-6e1cf192e68f__output-variable_IN",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -215,7 +206,7 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1",
         "targetHandle": "IN",
         "id": "xy-edge_INPUT-VARIABLE_b3aa7540-b329-415e-bfbe-df4836997e85_BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1__output-variable_IN",
-        "selected": true
+        "selected": false
       },
       {
         "type": "smoothstep",
@@ -224,7 +215,16 @@ FUNCTION grafcet_copy : BOOL
         "target": "BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641",
         "targetHandle": "IN3",
         "id": "xy-edge_BLOCK_feab7d04-7b1b-4cc0-a5fe-f052cc608fb1_BLOCK_0f94f045-99c1-4a82-85d0-ef2e55149641__OUT_IN3",
-        "selected": true
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8ef",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7",
+        "targetHandle": "IN2",
+        "id": "xy-edge__BLOCK_d057fc42-8532-45e6-b7ba-82f29734f8efOUT-BLOCK_25beff90-909a-4150-95e7-d5ff12f2dee7IN2",
+        "selected": false
       }
     ],
     "nodes": [
@@ -1355,7 +1355,7 @@ FUNCTION grafcet_copy : BOOL
         "type": "block",
         "position": {
           "x": 1184,
-          "y": 496
+          "y": 464
         },
         "data": {
           "handles": [
