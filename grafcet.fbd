@@ -1,0 +1,1437 @@
+FUNCTION grafcet_copy : BOOL
+  VAR_INPUT
+    WaterLevel : REAL := 0.0;
+  END_VAR
+  VAR_OUTPUT
+    ValveOpen : BOOL := 0;
+    PurgeOpen : BOOL := 0;
+  END_VAR
+  VAR
+    HighLevel : REAL := 5.0;
+    LowLevel : BOOL := 0;
+    VeryHighLevel : BOOL := 0;
+    ValveOpened : BOOL := 0;
+    PurgeOpened : BOOL := 0;
+  END_VAR
+
+{
+  "name": "grafcet_copy",
+  "rung": {
+    "comment": "",
+    "edges": [
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_e79a66ee-26cd-4318-a801-c789868950de",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_9845f6b5-0192-43a1-b839-a37900927161",
+        "targetHandle": "IN2",
+        "id": "xy-edge__INPUT-VARIABLE_e79a66ee-26cd-4318-a801-c789868950deoutput-variable-BLOCK_9845f6b5-0192-43a1-b839-a37900927161IN2"
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_7782c862-a11d-44de-907f-57ee22f90d7b",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_9845f6b5-0192-43a1-b839-a37900927161",
+        "targetHandle": "IN1",
+        "id": "xy-edge__INPUT-VARIABLE_7782c862-a11d-44de-907f-57ee22f90d7boutput-variable-BLOCK_9845f6b5-0192-43a1-b839-a37900927161IN1"
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_7782c862-a11d-44de-907f-57ee22f90d7b",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_5999bbbf-545e-45d3-94df-7505dae9169b",
+        "targetHandle": "IN1",
+        "id": "xy-edge__INPUT-VARIABLE_7782c862-a11d-44de-907f-57ee22f90d7boutput-variable-BLOCK_5999bbbf-545e-45d3-94df-7505dae9169bIN1",
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_e79a66ee-26cd-4318-a801-c789868950de",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_5999bbbf-545e-45d3-94df-7505dae9169b",
+        "targetHandle": "IN2",
+        "id": "xy-edge__INPUT-VARIABLE_e79a66ee-26cd-4318-a801-c789868950deoutput-variable-BLOCK_5999bbbf-545e-45d3-94df-7505dae9169bIN2",
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_5999bbbf-545e-45d3-94df-7505dae9169b",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_d6abe215-7496-4743-8406-8106269d004b",
+        "targetHandle": "IN",
+        "id": "xy-edge__BLOCK_5999bbbf-545e-45d3-94df-7505dae9169bOUT-BLOCK_d6abe215-7496-4743-8406-8106269d004bIN",
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_d6abe215-7496-4743-8406-8106269d004b",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_18660447-57da-4c77-afc9-b92ea4c7457f",
+        "targetHandle": "IN2",
+        "id": "xy-edge__BLOCK_d6abe215-7496-4743-8406-8106269d004bOUT-BLOCK_18660447-57da-4c77-afc9-b92ea4c7457fIN2",
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_9845f6b5-0192-43a1-b839-a37900927161",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_18660447-57da-4c77-afc9-b92ea4c7457f",
+        "targetHandle": "IN1",
+        "id": "xy-edge__BLOCK_9845f6b5-0192-43a1-b839-a37900927161OUT-BLOCK_18660447-57da-4c77-afc9-b92ea4c7457fIN1"
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_18660447-57da-4c77-afc9-b92ea4c7457f",
+        "sourceHandle": "OUT",
+        "target": "BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172",
+        "targetHandle": "IN1",
+        "id": "xy-edge__BLOCK_18660447-57da-4c77-afc9-b92ea4c7457fOUT-BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172IN1"
+      },
+      {
+        "type": "smoothstep",
+        "source": "INPUT-VARIABLE_aece1c0c-cf7d-4b52-a7e5-f1029059719f",
+        "sourceHandle": "output-variable",
+        "target": "BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172",
+        "targetHandle": "IN2",
+        "id": "xy-edge__INPUT-VARIABLE_aece1c0c-cf7d-4b52-a7e5-f1029059719foutput-variable-BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172IN2",
+        "selected": false
+      },
+      {
+        "type": "smoothstep",
+        "source": "BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172",
+        "sourceHandle": "OUT",
+        "target": "OUTPUT-VARIABLE_72c1e781-ccfb-4916-9f4f-ad21e7b3c57b",
+        "targetHandle": "input-variable",
+        "id": "xy-edge__BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172OUT-OUTPUT-VARIABLE_72c1e781-ccfb-4916-9f4f-ad21e7b3c57binput-variable"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "INPUT-VARIABLE_7782c862-a11d-44de-907f-57ee22f90d7b",
+        "type": "input-variable",
+        "position": {
+          "x": 256,
+          "y": 144
+        },
+        "width": 96,
+        "height": 32,
+        "measured": {
+          "width": 96,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 480,
+                "y": 48
+              },
+              "relPosition": {
+                "x": 80,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "inputHandles": [],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 480,
+                "y": 48
+              },
+              "relPosition": {
+                "x": 80,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "outputConnector": {
+            "glbPosition": {
+              "x": 480,
+              "y": 48
+            },
+            "relPosition": {
+              "x": 80,
+              "y": 16
+            },
+            "id": "output-variable",
+            "position": "right",
+            "type": "source"
+          },
+          "numericId": "9312404",
+          "variable": {
+            "id": "",
+            "name": "WaterLevel",
+            "type": {
+              "definition": "base-type",
+              "value": "REAL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "input-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_9845f6b5-0192-43a1-b839-a37900927161",
+        "type": "block",
+        "position": {
+          "x": 688,
+          "y": 16
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 704,
+                "y": 64
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 704,
+                "y": 112
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 788,
+                "y": 64
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 704,
+                "y": 64
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 704,
+                "y": 112
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 788,
+                "y": 64
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 704,
+              "y": 64
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 788,
+              "y": 64
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "9860908",
+          "variant": {
+            "name": "LE",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "base-type",
+                  "value": "BOOL"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_ELEMENTARY"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_ELEMENTARY"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Comparison"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 120,
+        "measured": {
+          "width": 84,
+          "height": 120
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "INPUT-VARIABLE_e79a66ee-26cd-4318-a801-c789868950de",
+        "type": "input-variable",
+        "position": {
+          "x": 576,
+          "y": 176
+        },
+        "width": 80,
+        "height": 32,
+        "measured": {
+          "width": 80,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 672,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 64,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "inputHandles": [],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 672,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 64,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "outputConnector": {
+            "glbPosition": {
+              "x": 672,
+              "y": 128
+            },
+            "relPosition": {
+              "x": 64,
+              "y": 16
+            },
+            "id": "output-variable",
+            "position": "right",
+            "type": "source"
+          },
+          "numericId": "4036831",
+          "variable": {
+            "id": "",
+            "name": "HighLevel",
+            "type": {
+              "definition": "base-type",
+              "value": "BOOL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "input-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "OUTPUT-VARIABLE_72c1e781-ccfb-4916-9f4f-ad21e7b3c57b",
+        "type": "output-variable",
+        "position": {
+          "x": 1712,
+          "y": 80
+        },
+        "width": 96,
+        "height": 32,
+        "measured": {
+          "width": 96,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 880,
+                "y": 96
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 16
+              },
+              "id": "input-variable",
+              "position": "left",
+              "type": "target"
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 880,
+                "y": 96
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 16
+              },
+              "id": "input-variable",
+              "position": "left",
+              "type": "target"
+            }
+          ],
+          "outputHandles": [],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 880,
+              "y": 96
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 16
+            },
+            "id": "input-variable",
+            "position": "left",
+            "type": "target"
+          },
+          "numericId": "2578318",
+          "variable": {
+            "id": "",
+            "name": "ValveOpen",
+            "type": {
+              "definition": "base-type",
+              "value": "BOOL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "output-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_5999bbbf-545e-45d3-94df-7505dae9169b",
+        "type": "block",
+        "position": {
+          "x": 736,
+          "y": 256
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 736,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 736,
+                "y": 352
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 820,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 736,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 736,
+                "y": 352
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 820,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 736,
+              "y": 304
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 820,
+              "y": 304
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "4506831",
+          "variant": {
+            "name": "GT",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "base-type",
+                  "value": "BOOL"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_ELEMENTARY"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_ELEMENTARY"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Comparison"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 120,
+        "measured": {
+          "width": 84,
+          "height": 120
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "INPUT-VARIABLE_aece1c0c-cf7d-4b52-a7e5-f1029059719f",
+        "type": "input-variable",
+        "position": {
+          "x": 1088,
+          "y": 192
+        },
+        "width": 80,
+        "height": 32,
+        "measured": {
+          "width": 80,
+          "height": 32
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1104,
+                "y": -80
+              },
+              "relPosition": {
+                "x": 64,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "inputHandles": [],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1104,
+                "y": -80
+              },
+              "relPosition": {
+                "x": 64,
+                "y": 16
+              },
+              "id": "output-variable",
+              "position": "right",
+              "type": "source"
+            }
+          ],
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1104,
+              "y": -80
+            },
+            "relPosition": {
+              "x": 64,
+              "y": 16
+            },
+            "id": "output-variable",
+            "position": "right",
+            "type": "source"
+          },
+          "numericId": "8605865",
+          "variable": {
+            "id": "",
+            "name": "LowLevel",
+            "type": {
+              "definition": "base-type",
+              "value": "BOOL"
+            },
+            "class": "local",
+            "location": "",
+            "documentation": "",
+            "debug": false
+          },
+          "executionOrder": 0,
+          "variant": "input-variable",
+          "negated": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "deletable": true,
+        "selectable": true,
+        "draggable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_18660447-57da-4c77-afc9-b92ea4c7457f",
+        "type": "block",
+        "position": {
+          "x": 992,
+          "y": 48
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 960,
+                "y": 256
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 960,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1044,
+                "y": 256
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 960,
+                "y": 256
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 960,
+                "y": 304
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1044,
+                "y": 256
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 960,
+              "y": 256
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1044,
+              "y": 256
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "8332130",
+          "variant": {
+            "name": "AND",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 120,
+        "measured": {
+          "width": 84,
+          "height": 120
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_d6abe215-7496-4743-8406-8106269d004b",
+        "type": "block",
+        "position": {
+          "x": 880,
+          "y": 240
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 912,
+                "y": 272
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 984,
+                "y": 272
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 912,
+                "y": 272
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 984,
+                "y": 272
+              },
+              "relPosition": {
+                "x": 72,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 912,
+              "y": 272
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 984,
+              "y": 272
+            },
+            "relPosition": {
+              "x": 72,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "729845",
+          "variant": {
+            "name": "NOT",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": false,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 72,
+        "height": 72,
+        "measured": {
+          "width": 72,
+          "height": 72
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "BLOCK_bb7e3e79-18f9-4b2b-bfaf-37fc8a690172",
+        "type": "block",
+        "position": {
+          "x": 1184,
+          "y": 48
+        },
+        "data": {
+          "handles": [
+            {
+              "glbPosition": {
+                "x": 1168,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1168,
+                "y": 176
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1252,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputHandles": [
+            {
+              "glbPosition": {
+                "x": 1168,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 48
+              },
+              "id": "IN1",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 48,
+                "left": 0
+              }
+            },
+            {
+              "glbPosition": {
+                "x": 1168,
+                "y": 176
+              },
+              "relPosition": {
+                "x": 0,
+                "y": 96
+              },
+              "id": "IN2",
+              "position": "left",
+              "type": "target",
+              "style": {
+                "top": 96,
+                "left": 0
+              }
+            }
+          ],
+          "outputHandles": [
+            {
+              "glbPosition": {
+                "x": 1252,
+                "y": 128
+              },
+              "relPosition": {
+                "x": 84,
+                "y": 48
+              },
+              "id": "OUT",
+              "position": "right",
+              "type": "source",
+              "style": {
+                "top": 48,
+                "right": 0
+              }
+            }
+          ],
+          "inputConnector": {
+            "glbPosition": {
+              "x": 1168,
+              "y": 128
+            },
+            "relPosition": {
+              "x": 0,
+              "y": 48
+            },
+            "id": "IN1",
+            "position": "left",
+            "type": "target",
+            "style": {
+              "top": 48,
+              "left": 0
+            }
+          },
+          "outputConnector": {
+            "glbPosition": {
+              "x": 1252,
+              "y": 128
+            },
+            "relPosition": {
+              "x": 84,
+              "y": 48
+            },
+            "id": "OUT",
+            "position": "right",
+            "type": "source",
+            "style": {
+              "top": 48,
+              "right": 0
+            }
+          },
+          "numericId": "6023047",
+          "variant": {
+            "name": "XOR",
+            "type": "function",
+            "language": "st",
+            "variables": [
+              {
+                "name": "OUT",
+                "class": "output",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN1",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              },
+              {
+                "name": "IN2",
+                "class": "input",
+                "type": {
+                  "definition": "generic-type",
+                  "value": "ANY_BIT"
+                }
+              }
+            ],
+            "body": "",
+            "documentation": "",
+            "extensible": true,
+            "category": "Bitwise"
+          },
+          "variable": {
+            "name": ""
+          },
+          "executionOrder": 0,
+          "executionControl": false,
+          "draggable": true,
+          "selectable": true,
+          "deletable": true
+        },
+        "width": 84,
+        "height": 120,
+        "measured": {
+          "width": 84,
+          "height": 120
+        },
+        "draggable": true,
+        "selectable": true,
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "selectedNodes": []
+  }
+}
+END_FUNCTION
