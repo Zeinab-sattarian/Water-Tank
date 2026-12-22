@@ -15,7 +15,7 @@ FUNCTION grafcet_copy : BOOL
   END_VAR
 
 {
-  "name": "grafcet_copy",
+  "name": "grafcet",
   "rung": {
     "comment": "",
     "edges": [
